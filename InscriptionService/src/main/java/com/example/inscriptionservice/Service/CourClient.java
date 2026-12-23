@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 @FeignClient(name = "CourService")
 public interface CourClient {
-    @GetMapping("/getcour/{id}")
+    @GetMapping("cour/getcour/{id}")
     CourDto getCourById(@PathVariable Integer id);
 
 }
